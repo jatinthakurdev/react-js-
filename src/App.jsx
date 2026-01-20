@@ -22,7 +22,7 @@ function App() {
   return (
     <div className="min-h-screen  bg-black">
       <div className="flex items-center justify-center">
-        <div className="bg-zinc-900 p-8 rounded-2xl shadow-lg w-full max-w-sm text-center">
+        <div className="bg-zinc-700 p-8 rounded-2xl shadow-lg w-full max-w-sm text-center">
           <h2 className="text-gray-300 text-lg mb-2 tracking-wide">
             Counter App
           </h2>
